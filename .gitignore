@@ -1,0 +1,11 @@
+# GROMACS grandes
+*.trr
+*.xtc
+*.edr
+*.cpt
+*.tng
+
+# logs/outputs
+*.log
+slurm-*.out
+*.out
