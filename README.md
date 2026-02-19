@@ -2,15 +2,15 @@ This repository contains all necessary files and results for the molecular dynam
 
 The dataset and code support a complete workflow for preparing, running and analyzing molecular dynamics simulations of the tripeptide ANA using GROMACS, including:
 
-GROMACS input and configuration files (.mdp, .ndx, .top, etc.)
+   - GROMACS input and configuration files (.mdp, .ndx, .top, etc.)
 
-SLURM job scripts used for execution on a compute cluster
+   - SLURM job scripts used for execution on a compute cluster
 
-Scripts and data analysis (e.g., R scripts and processed results)
+   - Scripts and data analysis (e.g., R scripts and processed results)
 
-Plots and figures summarizing physical properties such as energy, temperature, bond distances, angles, dihedrals, radius of gyration, and velocity distributions
+   - Plots and figures summarizing physical properties such as energy, temperature, bond distances, angles, dihedrals, radius of gyration, and velocity distributions
 
-The final written report in PDF format (spanish)
+   - The final written report in PDF format (spanish)
 
 Large raw trajectory and energy files (.trr, .edr, etc.) are excluded to keep the repository lightweight and focused on reproducibility and interpretation.
 
